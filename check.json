@@ -1,0 +1,37 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "box_count": 2,
+    "results": [
+      {
+        "box": "Edge 1",
+        "surveyed_dates": 5,
+        "occupied_dates": 4,
+        "occupancy_percent": 80.0,
+        "unknown_dates": 1,
+        "unvisited_days": 1,
+        "longest_streak": {
+          "days": 3,
+          "from": "2024-02-27",
+          "through": "2024-02-29"
+        }
+      },
+      {
+        "box": "Edge 2",
+        "surveyed_dates": 0,
+        "occupied_dates": 0,
+        "occupancy_percent": null,
+        "unknown_dates": 0,
+        "unvisited_days": 0,
+        "longest_streak": {
+          "days": 0,
+          "from": null,
+          "through": null
+        }
+      }
+    ]
+  }
+}
